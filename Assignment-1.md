@@ -1,5 +1,3 @@
-# Assignment 1:
-
 Follow the instructions below to download the required libraries:
 
 1. `pip install spacy`
