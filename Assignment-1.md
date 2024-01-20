@@ -5,6 +5,7 @@ Follow the instructions below to download the required libraries:
 3. Run `python` on the command line, then:
 > * `import nltk`
 > * `nltk.download('punkt')`
+4. `pip install rank-bm25`
 
 To run the code:
 `python assignment_1.py`
