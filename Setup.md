@@ -1,4 +1,4 @@
-Follow the instructions below to download the required libraries:
+### Follow the instructions below to download the required libraries:
 
 1. `pip install spacy`
 2. `python -m spacy download en_core_web_sm`
@@ -8,8 +8,9 @@ Follow the instructions below to download the required libraries:
 > * `nltk.download('stopwords')`
 4. `pip install rank-bm25`
 5. `pip install contractions`
+6. `pip install gensim `
 
-To run the code:
-`python assignment_1.py`
-
+### To run the code:
+1. Run `pre_run.py`
+2. Run `main_tf_idf.py` or `main_bm25.py`
 ***
