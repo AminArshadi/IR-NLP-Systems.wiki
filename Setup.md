@@ -10,7 +10,9 @@
 5. `pip install contractions`
 6. `pip install gensim `
 
-### To run the code:
+### To run the code (best result):
 1. Run `pre_run.py`
-2. Run `main_tf_idf.py` or `main_bm25.py`
+2. Run `main_bm25.py`
+3. Run `main_st.py`
+4. Run `hybrid.py`
 ***
